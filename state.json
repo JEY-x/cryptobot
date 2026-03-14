@@ -1,0 +1,15 @@
+{
+  "api_key": "1S4iQi66iJ5KFe5r2IYXUEykVtMk8FZi4DdYNNi8baxO5l5wZsYbBfXd6OwCGtgK",
+  "api_secret": "hS0ucBBRatrhO8huxtqYqxnGBpghIrAN7Nl84rfPccETfxxc0Swqwb7iCG1m7ZZi",
+  "testnet": true,
+  "symbol": "BTCUSDT",
+  "interval": "10m",
+  "capital_usd": 20,
+  "risk_pct": 5,
+  "candle_threshold_pct": 0.05,
+  "rr_target": 3,
+  "tp_check_minutes": 10,
+  "max_trades_per_day": 5,
+  "direction": "both",
+  "bot_running": true
+}

@@ -1,0 +1,4 @@
+flask==3.0.0
+flask-cors==4.0.0
+python-binance==1.0.19
+schedule==1.2.1
